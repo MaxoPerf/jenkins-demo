@@ -1,6 +1,6 @@
 # Demo load test kept in git: a tiny k6 smoke run against the MaxoPerf marketing site.
 version: 1
-name: "CI adapter demo smoke"
+name: "Jenkins demo smoke"
 projectId: "prj-070587bf73"
 engineKind: k6
 entrypoint: .maxoperf/tests/scripts/smoke.js
